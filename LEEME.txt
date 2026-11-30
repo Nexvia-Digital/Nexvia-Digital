@@ -1,0 +1,14 @@
+NEXVIA DIGITAL - SITIO WEB
+
+Este paquete contiene index.html con las imágenes fotográficas incrustadas como datos dentro del propio HTML y el favicon SVG integrado en el código.
+No necesita carpeta assets, enlaces de imágenes externos, Google Fonts ni bibliotecas externas para mostrar el diseño.
+
+PUBLICACIÓN EN GITHUB PAGES:
+1. Descarga y descomprime el ZIP.
+2. Abre el repositorio de GitHub de NEXVIA DIGITAL.
+3. Sube el archivo index.html a la raíz del repositorio y reemplaza el anterior.
+4. Confirma los cambios (Commit changes).
+5. Espera a que GitHub Pages termine la publicación y recarga el sitio.
+
+El formulario abre WhatsApp con los datos escritos; no guarda la información en una base de datos.
+La inversión publicitaria de Meta y servicios externos como dominio, hosting o licencias no están incluidos en los planes.
